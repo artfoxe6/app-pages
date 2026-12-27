@@ -1,0 +1,75 @@
+@import url("../../assets/styles.css");
+
+:root {
+  color-scheme: light;
+  --background: #fff8ea;
+  --surface: #ffefc9;
+  --text: #14353a;
+  --muted: #436365;
+  --line: rgba(20, 53, 58, 0.16);
+  --accent: #b84229;
+}
+
+.brand-icon {
+  display: block;
+  border-radius: 9px;
+}
+
+.app-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(260px, 0.8fr);
+  align-items: center;
+  gap: 6vw;
+}
+
+.app-hero h1 {
+  font-family: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  font-size: clamp(52px, 8vw, 104px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.app-picture img {
+  display: block;
+  width: min(100%, 380px);
+  height: auto;
+  margin: auto;
+  border-radius: 22.5%;
+  box-shadow: 0 30px 70px rgba(20, 53, 58, 0.22);
+}
+
+.app-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.feature-row {
+  display: grid;
+  gap: 6px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.feature-row strong {
+  font-size: 20px;
+}
+
+.feature-row small {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@media (max-width: 760px) {
+  .app-hero {
+    grid-template-columns: 1fr;
+    gap: 48px;
+    padding-top: 72px;
+  }
+
+  .app-picture img {
+    width: min(56vw, 240px);
+  }
+}
