@@ -1,7 +1,7 @@
 // Written by tools/policy_page.py in the game's repository. Don't edit it here.
 const policy = {
   "zh": {
-    "date": "更新日期：2026 年 12 月 27 日",
+    "date": "更新日期：2026 年 12 月 28 日",
     "intro": "一口派对由一位个人开发者制作，不是公司，这一页里的「我们」就是这位开发者。游戏不用注册账号，没有广告，也不跟踪你。下面写明游戏会用到哪些数据、存在哪里、怎么删掉。",
     "device": "只留在你设备上的",
     "device_1": "设置、贴纸、战绩，以及你给好友写的备注，都只存在你的设备里，不会发给我们。游戏还会在设备里留一份好友名单，没联网时也能看。删掉游戏，设备里的这些就没了。",
@@ -19,7 +19,8 @@ const policy = {
     "services": "帮我们联机的服务",
     "services_1": "我们自己的服务器：游戏从这里读取公告和游戏库里的推荐，读取时不带任何编号。连接经 Cloudflare 转发，它会为了传输和安全处理你的 IP 地址。",
     "services_2": "Epic Online Services：负责在线匹配和在线房间，不需要 Epic 账号。它用一个和设备绑定的匿名身份进入房间，登录时会带上游戏给你起的名字。设备之间连不通时，对局数据改由 Epic 的中继转发。",
-    "services_3": "Epic 只能用这些数据来提供上面的服务。Cloudflare 负责转发，也可能用转发时留下的网络记录来保护和改进它自己的服务。两家都在条款里保证会保护这些数据；对数据的保护低于本政策的服务，我们不会用。",
+    "services_3": "GitHub：联网时，游戏从这里读取一个小文件，看你的版本还能不能在线玩，读取时不带任何编号。GitHub 会为了安全记录你的 IP 地址。",
+    "services_4": "Epic 只能用这些数据来提供上面的服务。Cloudflare 负责转发，也可能用转发时留下的网络记录来保护和改进它自己的服务。三家都在条款或隐私声明里保证会保护这些数据；对数据的保护低于本政策的服务，我们不会用。",
     "never": "我们没有做的",
     "never_1": "没有广告，没有第三方统计工具，不出售数据，不读取通讯录、照片、麦克风、摄像头和位置。",
     "children": "孩子",
@@ -28,7 +29,7 @@ const policy = {
     "contact_1": "这份政策如果有改动，会随游戏更新，最上面的日期也会跟着改。有问题可以写信到 <a href=\"mailto:mckejy@gmail.com\">mckejy@gmail.com</a>。"
   },
   "en": {
-    "date": "Last updated: December 27, 2026",
+    "date": "Last updated: December 28, 2026",
     "intro": "Bite-Size Party is made by one independent developer, not a company. \"We\" on this page means that developer. The game has no accounts, no ads, and no tracking. This page says what data it uses, where it is kept, and how to delete it.",
     "device": "What stays on your device",
     "device_1": "Settings, stickers, match history, and the nicknames you give your friends are stored only on your device. They are never sent to us. The game also keeps a copy of your friends list, so you can see it without a connection. Delete the game and all of this is gone from your device.",
@@ -46,7 +47,8 @@ const policy = {
     "services": "Services that make online play work",
     "services_1": "Our own server: the game reads announcements and the library's recommendations from it, without sending any number. The connection passes through Cloudflare, which processes your IP address for delivery and security.",
     "services_2": "Epic Online Services: runs online matching and online rooms. You don't need an Epic account. It signs in with an anonymous identity tied to your device, together with the name the game made up for you. When two devices can't connect directly, Epic's relays pass the match data on.",
-    "services_3": "Epic may use this data only to run these services. Cloudflare delivers our traffic, and may also use information about that traffic to keep its own services secure and improve them. Both commit in their terms to protecting the data, and we only use services that protect it at least as well as this policy does.",
+    "services_3": "GitHub: when there is a connection, the game reads a small file there to see whether your version can still play online, without sending any number. GitHub logs your IP address for security.",
+    "services_4": "Epic may use this data only to run these services. Cloudflare delivers our traffic, and may also use information about that traffic to keep its own services secure and improve them. All three commit in their terms or privacy statements to protecting the data, and we only use services that protect it at least as well as this policy does.",
     "never": "What we don't do",
     "never_1": "No ads, no third-party analytics, no selling of data, and no access to contacts, photos, microphone, camera, or location.",
     "children": "Children",
