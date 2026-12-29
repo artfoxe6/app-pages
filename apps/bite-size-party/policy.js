@@ -1,12 +1,12 @@
 // Written by tools/policy_page.py in the game's repository. Don't edit it here.
 const policy = {
   "zh": {
-    "date": "更新日期：2026 年 12 月 28 日",
+    "date": "更新日期：2026 年 12 月 29 日",
     "intro": "一口派对由一位个人开发者制作，不是公司，这一页里的「我们」就是这位开发者。游戏不用注册账号，没有广告，也不跟踪你。下面写明游戏会用到哪些数据、存在哪里、怎么删掉。",
     "device": "只留在你设备上的",
     "device_1": "设置、贴纸、战绩，以及你给好友写的备注，都只存在你的设备里，不会发给我们。游戏还会在设备里留一份好友名单，没联网时也能看。删掉游戏，设备里的这些就没了。",
     "play": "匿名游玩数据，你同意才有",
-    "play_1": "第一次打开游戏时会问你。只有你同意，游戏才会把这些发给我们自己的服务器：每天玩了哪些游戏、各玩了几局、有没有打完、是怎么选到的、同场有没有别的玩家，以及你点的「好玩」或「不好玩」和当时的输赢。我们用它了解哪些游戏好玩、哪些要改。",
+    "play_1": "打完第一局后，游戏会问你一次。你回答之前，这些记录只留在你的设备里，不同意就删掉。只有你同意，游戏才会把这些发给我们自己的服务器：每天玩了哪些游戏、各玩了几局、有没有打完、是怎么选到的、同场有没有别的玩家，在线匹配找了几次、多久找到人、最后怎样，以及你点的「好玩」或「不好玩」和当时的输赢。我们用它了解哪些游戏好玩、哪些要改、匹配顺不顺利。",
     "play_2": "这些数据带一个随机编号，是游戏在你设备上生成的，只用来避免把同一个人算成好几个。它和你的名字、好友、设备都没有关系，我们也不会把你的 IP 地址和它存在一起。每日数据保存 400 天，之后删除；你点的「好玩」或「不好玩」会一直留着，用来算每款游戏的评价。",
     "play_3": "随时可以在「设置」的「帮我们改进」里关掉。关掉后不再上传，设备里的编号和还没上传的数据会一起删除。之前上传过的还在服务器上，但已经没有东西能把它和你对上。",
     "friends": "好友",
@@ -29,12 +29,12 @@ const policy = {
     "contact_1": "这份政策如果有改动，会随游戏更新，最上面的日期也会跟着改。有问题可以写信到 <a href=\"mailto:mckejy@gmail.com\">mckejy@gmail.com</a>。"
   },
   "en": {
-    "date": "Last updated: December 28, 2026",
+    "date": "Last updated: December 29, 2026",
     "intro": "Bite-Size Party is made by one independent developer, not a company. \"We\" on this page means that developer. The game has no accounts, no ads, and no tracking. This page says what data it uses, where it is kept, and how to delete it.",
     "device": "What stays on your device",
     "device_1": "Settings, stickers, match history, and the nicknames you give your friends are stored only on your device. They are never sent to us. The game also keeps a copy of your friends list, so you can see it without a connection. Delete the game and all of this is gone from your device.",
     "play": "Anonymous play data, only if you agree",
-    "play_1": "The game asks you the first time you open it. Only if you say yes does it send our own server the following: which games you play each day, how many matches, whether you finish them, how each one was picked, whether other people were in the match, and your Fun or Not fun answers with whether you had won. We use it to learn which games are fun and which need work.",
+    "play_1": "The game asks you once, after your first match. Until you answer, these counts stay on your device, and if you say no they are deleted. Only if you say yes does the game send our own server the following: which games you play each day, how many matches, whether you finish them, how each one was picked, whether other people were in the match, how often you looked for players online, how long finding them took and how it ended, and your Fun or Not fun answers with whether you had won. We use it to learn which games are fun, which need work, and whether finding players goes well.",
     "play_2": "The data carries a random number made up on your device, only so that one player isn't counted as several. It isn't linked to your name, your friends, or your device, and we don't store your IP address with it. Daily play counts are deleted after 400 days. Your answers are kept, because they make up each game's rating.",
     "play_3": "You can turn this off at any time in Settings, under Help us improve. Nothing more is sent, and the number and any unsent data are deleted from your device. What was sent before stays on the server, with nothing left to match it to you.",
     "friends": "Friends",
