@@ -2,5 +2,8 @@
   "minimum": 131,
   "pause": null,
   "off": {},
-  "news": null
+  "news": null,
+  "community": [
+    {"name": "Discord", "icon": "discord.png", "url": "https://discord.gg/vY4BUNgkv"}
+  ]
 }
