@@ -1,16 +1,16 @@
 // Written by tools/policy_page.py in the game's repository. Don't edit it here.
 const policy = {
   "zh": {
-    "date": "更新日期：2026 年 12 月 29 日",
+    "date": "更新日期：2027 年 1 月 2 日",
     "intro": "一口派对由一位个人开发者制作，不是公司，这一页里的「我们」就是这位开发者。游戏不用注册账号，没有广告，也不跟踪你。下面写明游戏会用到哪些数据、存在哪里、怎么删掉。",
     "device": "只留在你设备上的",
-    "device_1": "设置、贴纸和战绩都只存在你的设备里，不会发给我们。删掉游戏，设备里的这些就没了。只有你点「粘贴」时，游戏才会读你在别处复制的内容，从里面找房间码。",
+    "device_1": "设置、贴纸和战绩都只存在你的设备里，不会发给我们。你点的「好玩」「不好玩」也存在设备里，游戏靠它多给你喜欢的游戏；只有你同意分享游玩数据，我们才会收到。删掉游戏，设备里的这些就没了。只有你点「粘贴」时，游戏才会读你在别处复制的内容，从里面找房间码。",
     "play": "匿名游玩数据，你同意才有",
     "play_1": "打完第一局后，游戏会问你一次。你回答之前，这些记录只留在你的设备里，不同意就删掉。只有你同意，游戏才会把这些发给我们自己的服务器：每天玩了哪些游戏、各玩了几局、有没有打完、是怎么选到的、同场有没有别的玩家，在线匹配找了几次、多久找到人、最后怎样，以及你点的「好玩」或「不好玩」和当时的输赢。我们用它了解哪些游戏好玩、哪些要改、匹配顺不顺利。",
     "play_2": "这些数据带一个随机编号，是游戏在你设备上生成的，只用来避免把同一个人算成好几个。它和你的名字、设备都没有关系，我们也不会把你的 IP 地址和它存在一起。每日数据保存 400 天，之后删除；你点的「好玩」或「不好玩」会一直留着，用来算每款游戏的评价。",
-    "play_3": "随时可以在「设置」的「帮我们改进」里关掉。关掉后不再上传，设备里的编号和还没上传的数据会一起删除。之前上传过的还在服务器上，但已经没有东西能把它和你对上。",
+    "play_3": "随时可以在「设置」的「帮我们改进」里关掉。关掉后不再上传，设备里的编号和还没上传的数据会一起删除。你点的「好玩」「不好玩」只留在设备里。之前上传过的还在服务器上，但已经没有东西能把它和你对上。",
     "room": "联机时，同房的人能看到什么",
-    "room_1": "你的名字（由游戏随机生成）、角色、房间里的操作和成绩，会发给同一房间的玩家，不然没法一起玩。附近联机时，这些直接在设备之间传，不经过服务器。",
+    "room_1": "你的名字（由游戏随机生成）、角色、房间里的操作和成绩，会发给同一房间的玩家，不然没法一起玩。面对面联机时，这些直接在设备之间传，不经过服务器。",
     "room_2": "在线玩时，房主的设备会尽量和每位玩家的设备直接相连，双方的设备因此能看到对方的 IP 地址，和陌生人匹配时也一样。除房主外，其他玩家的设备之间不相连。",
     "services": "帮我们联机的服务",
     "services_1": "我们自己的服务器：游戏从这里读取游戏库里的推荐，读取时不带任何编号。连接经 Cloudflare 转发，它会为了传输和安全处理你的 IP 地址。",
@@ -27,14 +27,14 @@ const policy = {
     "contact_1": "这份政策如果有改动，会随游戏更新，最上面的日期也会跟着改。有问题可以写信到 <a href=\"mailto:mckejy@gmail.com\">mckejy@gmail.com</a>。"
   },
   "en": {
-    "date": "Last updated: December 29, 2026",
+    "date": "Last updated: January 2, 2027",
     "intro": "Bite-Size Party is made by one independent developer, not a company. \"We\" on this page means that developer. The game has no accounts, no ads, and no tracking. This page says what data it uses, where it is kept, and how to delete it.",
     "device": "What stays on your device",
-    "device_1": "Settings, stickers, and match history are stored only on your device. They are never sent to us. Delete the game and all of this is gone from your device. The game reads what you copied elsewhere only when you tap Paste, to find a room code in it.",
+    "device_1": "Settings, stickers, and match history are stored only on your device. They are never sent to us. Your Fun and Not fun answers are kept there too, so the game can offer you more of what you like. We only receive them if you agree to share play data. Delete the game and all of this is gone from your device. The game reads what you copied elsewhere only when you tap Paste, to find a room code in it.",
     "play": "Anonymous play data, only if you agree",
     "play_1": "The game asks you once, after your first match. Until you answer, these counts stay on your device, and if you say no they are deleted. Only if you say yes does the game send our own server the following: which games you play each day, how many matches, whether you finish them, how each one was picked, whether other people were in the match, how often you looked for players online, how long finding them took and how it ended, and your Fun or Not fun answers with whether you had won. We use it to learn which games are fun, which need work, and whether finding players goes well.",
     "play_2": "The data carries a random number made up on your device, only so that one player isn't counted as several. It isn't linked to your name or your device, and we don't store your IP address with it. Daily play counts are deleted after 400 days. Your answers are kept, because they make up each game's rating.",
-    "play_3": "You can turn this off at any time in Settings, under Help us improve. Nothing more is sent, and the number and any unsent data are deleted from your device. What was sent before stays on the server, with nothing left to match it to you.",
+    "play_3": "You can turn this off at any time in Settings, under Help us improve. Nothing more is sent, and the number and any unsent data are deleted from your device. Your Fun and Not fun answers stay on your device only. What was sent before stays on the server, with nothing left to match it to you.",
     "room": "What people in your room can see",
     "room_1": "Your name (made up by the game), your puffer, your moves, and your scores are sent to the other players in your room, because the match can't happen otherwise. When you play nearby, this goes straight from device to device and not through any server.",
     "room_2": "When you play online, the host's device connects straight to each player's device where it can, so those two devices can see each other's IP address. This includes matches with strangers. Apart from the host, players' devices don't connect to one another.",
